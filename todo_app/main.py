@@ -3,6 +3,7 @@ from models import ToDo
 
 app=FastAPI()
 
+#to store
 todos=[]
 
 @app.get("/")
